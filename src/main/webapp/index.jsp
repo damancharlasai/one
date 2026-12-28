@@ -84,7 +84,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 const products=[
-{id:1,name:"The Everyday ",category:"Fashion",price:89,old:119,rating:4.9,reviews:128,tag:"BESTSELLER",image:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85"},
+{id:1,name:"The Every occasion things ",category:"Fashion",price:89,old:119,rating:4.9,reviews:128,tag:"BESTSELLER",image:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85"},
 {id:2,name:"Studio Wireless Headphones",category:"Tech",price:149,old:189,rating:4.8,reviews:96,tag:"POPULAR",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"},
 {id:3,name:"Minimal Ceramic Table Set",category:"Home",price:54,old:69,rating:4.7,reviews:74,tag:"NEW",image:"https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=85"},
 {id:4,name:"Classic Everyday Sneakers",category:"Fashion",price:78,old:99,rating:4.9,reviews:211,tag:"",image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85"},
